@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative HTML Tables Guide</title>
+</head>
+<body>
+    <header>
+        <h1>🧩 Creative Guide to HTML Tables</h1>
+         <nav>
+            <a href="index.html">Home</a> |
+            <a href="first.html">How Internet Works</a> |
+            <a href="second.html">HTML Tutorial</a> |
+            <a href="third.html">HTML Tables</a> |
+            <a href="fourth.html">Website Basics</a> |
+            <a href="fifth.html">HTML Forms</a> |
+            <a href="sixth.html">HTML Media</a>
+        </nav>
+        <iframe src="https://www.youtube.com/embed/AJ4E1zf5tQs" allowfullscreen></iframe>
+    </header>
+    <main>
+        <section>
+            <h2>🌟 What is an HTML Table?</h2>
+            <p>
+                Imagine a table as a magical grid that organizes information into neat rows and columns—like a spreadsheet for your web page!
+            </p>
+            <p><strong>Example:</strong></p>
+            <table border="1">
+                <tr>
+                    <th>Company</th>
+                    <th>Contact</th>
+                    <th>Country</th>
+                </tr>
+                <tr>
+                    <td>Alfreds Futterkiste</td>
+                    <td>Maria Anders</td>
+                    <td>Germany</td>
+                </tr>
+                <tr>
+                    <td>Centro comercial Moctezuma</td>
+                    <td>Francisco Chang</td>
+                    <td>Mexico</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>🔤 Table Anatomy</h2>
+            <ul>
+                <li><strong>&lt;table&gt;:</strong> The big box that holds everything.</li>
+                <li><strong>&lt;tr&gt;:</strong> Table Row (like a line in your notebook).</li>
+                <li><strong>&lt;th&gt;:</strong> Table Header (bold and centered by default).</li>
+                <li><strong>&lt;td&gt;:</strong> Table Data (the regular cells).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🧠 Table Rows</h2>
+            <ul>
+                <li>Each table row starts with a <code>&lt;tr&gt;</code> and ends with a <code>&lt;/tr&gt;</code> tag.</li>
+                <li>tr stands for table row.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🏷️ Table Headers</h2>
+            <ul>
+                <li>Table headers are defined using the <code>&lt;th&gt;</code> tag.</li>
+                <li>Each <code>&lt;th&gt;</code> element represents a table cell.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>📦 Table Cells</h2>
+            <p>Each table cell is defined by a <code>&lt;td&gt;</code> and a <code>&lt;/td&gt;</code> tag.</p>
+            <ul>
+                <li>td stands for table data.</li>
+                <li>Everything between <strong>&lt;td&gt;</strong> and <strong>&lt;/td&gt;</strong> is the content of a table cell.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🎨 Table Borders</h2>
+            <p>Table borders can be added using the <code>border</code> attribute in the <code>&lt;table&gt;</code> tag.</p>
+            <p><strong>Example:</strong></p>
+            <table border="1">
+                <tr>
+                    <th>Company</th>
+                    <th>Contact</th>
+                    <th>Country</th>
+                </tr>
+                <tr>
+                    <td>coder army</td>
+                    <td>Rohit negi</td>
+                    <td>India</td>
+                </tr>
+                <tr>
+                    <td>Centro comercial Moctezuma</td>
+                    <td>Francisco Chang</td>
+                    <td>Mexico</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>✨ Colspan & Rowspan Magic</h2>
+            <h3>Colspan</h3>
+            <p>To make a cell span over multiple columns, use the <strong>colspan</strong> attribute:</p>
+            <table border="1">
+                <tr>
+                    <th colspan="2">Name</th>
+                    <th>Age</th>
+                </tr>
+                <tr>
+                    <td>Jill</td>
+                    <td>Smith</td>
+                    <td>43</td>
+                </tr>
+                <tr>
+                    <td>Eve</td>
+                    <td>Jackson</td>
+                    <td>57</td>
+                </tr>
+            </table>
+            <p><strong>Note:</strong> The value of the <strong>colspan</strong> attribute represents the number of columns to span.</p>
+
+            <h3>Rowspan</h3>
+            <p>To make a cell span over multiple rows, use the <strong>rowspan</strong> attribute:</p>
+            <table border="1">
+                <tr>
+                    <th>Name</th>
+                    <td>Jill</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">Phone</th>
+                    <td>555-1234</td>
+                </tr>
+                <tr>
+                    <td>555-8745</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>🧩 Table Layout Elements</h2>
+            <ul>
+                <li><code>&lt;table&gt;</code>: The container for the table.</li>
+                <li><code>&lt;thead&gt;</code>: The header section of the table.</li>
+                <li><code>&lt;tbody&gt;</code>: The body section of the table.</li>
+                <li><code>&lt;tfoot&gt;</code>: The footer section of the table.</li>
+            </ul>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Qty</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Book</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Pen</td>
+                        <td>10</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>Total</td>
+                        <td>13</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>🎉 Quick Recap</h2>
+            <ul>
+                <li>Tables organize info into rows and columns</li>
+                <li>Use <code>&lt;th&gt;</code> for headers, <code>&lt;td&gt;</code> for data</li>
+                <li>Try <code>colspan</code> and <code>rowspan</code> for creative layouts</li>
+                <li>Use <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code> for structure</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; Ritesh Ranjan</p>
+    </footer>
+</body>
+</html>

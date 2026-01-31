@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Media: Video, Audio & Symbols</title>
+</head>
+<body>
+    <header>
+        <h1>🎬 HTML Media: Video, Audio & Special Symbols</h1>
+        <nav>|
+            <a href="index.html">Home</a> |
+            <a href="first.html">How Internet Works</a> |
+            <a href="second.html">HTML Tutorial</a> |
+            <a href="third.html">HTML Tables</a> |
+            <a href="fourth.html">Website Basics</a> |
+            <a href="fifth.html">HTML Forms</a> |
+            <a href="sixth.html">HTML Media</a>
+        </nav>
+        <iframe src="https://www.youtube.com/embed/NGYp1zCBthk?list=PLQEaRBV9gAFvuqteq8ue-jANYIBD2H9BF&index=5" allowfullscreen></iframe>
+    </header>
+    <main>
+        <section>
+            <h2>🌟 Why Media Matters</h2>
+            <p>
+                The web isn’t just for text and images! <strong>Video and audio</strong> make websites fun, interactive, and powerful. Modern HTML lets you add media <em>without plugins</em>—it just works everywhere!
+            </p>
+        </section>
+        <section>
+            <h2>🎥 The <code>&lt;video&gt;</code> Tag</h2>
+            <ul>
+                <li><strong>Basic Player:</strong></li>
+                <pre>
+&lt;video src="rohit.mp4" controls&gt;&lt;/video&gt;
+                </pre>
+                <li><strong>Controls:</strong> Add <code>controls</code> for play, pause, volume, and fullscreen.</li>
+                <li><strong>Width &amp; Height:</strong> Set player size: <code>width="400" height="300"</code></li>
+                <li><strong>Autoplay &amp; Muted:</strong> <code>autoplay muted</code> starts video automatically (muted is required for autoplay).</li>
+                <li><strong>Loop:</strong> <code>loop</code> makes the video repeat forever.</li>
+                <li><strong>Poster:</strong> <code>poster="image.jpg"</code> shows a thumbnail before play.</li>
+            </ul>
+            <p><strong>Example:</strong></p>
+            <video src="rohit.mp4" width="320" height="180" controls poster="thumbnail.jpg"></video>
+        </section>
+        <section>
+            <h2>🔊 The <code>&lt;audio&gt;</code> Tag</h2>
+            <ul>
+                <li><strong>Embed Sound:</strong></li>
+                <pre>
+&lt;audio src="song.mp3" controls&gt;&lt;/audio&gt;
+                </pre>
+                <li><strong>Works like video:</strong> Supports <code>controls</code>, <code>autoplay</code>, <code>loop</code>, <code>muted</code>.</li>
+            </ul>
+            <p><strong>Example:</strong></p>
+            <audio src="./wavy.mp3" controls></audio>
+        </section>
+        <section>
+            <h2>🛡️ Best Practice: Multiple Formats</h2>
+            <p>
+                Not all browsers support the same video/audio formats. Use <code>&lt;source&gt;</code> inside <code>&lt;video&gt;</code> or <code>&lt;audio&gt;</code> for maximum compatibility.
+            </p>
+            <pre>
+&lt;video controls width="320"&gt;
+  &lt;source src="rohit.webm" type="video/webm"&gt;
+  &lt;source src="rohit.mp4" type="video/mp4"&gt;
+  Sorry, your browser can't play this video.
+&lt;/video&gt;
+            </pre>
+        </section>
+        <section>
+            <h2>🌍 Accessibility: <code>&lt;track&gt;</code> for Captions &amp; Subtitles</h2>
+            <ul>
+                <li>Add captions for hearing-impaired users or subtitles for translations.</li>
+                <pre>
+&lt;video controls&gt;
+  &lt;source src="movie.mp4" type="video/mp4"&gt;
+  &lt;track src="captions_en.vtt" kind="captions" srclang="en" label="English"&gt;
+&lt;/video&gt;
+                </pre>
+                <li><strong>kind:</strong> captions, subtitles, descriptions</li>
+                <li><strong>label:</strong> Name shown in player menu</li>
+            </ul>
+        </section>
+        <section>
+            <h2>⚡ Quick Comparison: <code>src</code> vs <code>&lt;source&gt;</code></h2>
+            <table border="1">
+                <tr>
+                    <th>Feature</th>
+                    <th><code>&lt;source&gt;</code> Method</th>
+                    <th><code>src</code> Method</th>
+                </tr>
+                <tr>
+                    <td>Compatibility</td>
+                    <td>Best (multiple formats)</td>
+                    <td>Good (single format)</td>
+                </tr>
+                <tr>
+                    <td>Flexibility</td>
+                    <td>High</td>
+                    <td>Low</td>
+                </tr>
+                <tr>
+                    <td>Simplicity</td>
+                    <td>More code</td>
+                    <td>Very simple</td>
+                </tr>
+                <tr>
+                    <td>Fallback</td>
+                    <td>Yes</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>Best For</td>
+                    <td>Public websites</td>
+                    <td>Quick tests</td>
+                </tr>
+            </table>
+        </section>
+        <section>
+            <h2>💡 Pro Tips</h2>
+            <ul>
+                <li>Use <strong>MP4</strong> for video and <strong>MP3</strong> for audio for best support.</li>
+                <li>Add <code>controls</code> for user-friendly playback.</li>
+                <li>Use <code>poster</code> for a nice video thumbnail.</li>
+                <li>Always provide fallback text for old browsers.</li>
+                <li>Add <code>&lt;track&gt;</code> for accessibility!</li>
+            </ul>
+        </section>
+        <section>
+            <h2>© Special Symbols: Entities</h2>
+            <ul>
+                <li>Use <strong>entities</strong> to show special characters in HTML:</li>
+            </ul>
+            <table border="1">
+                <tr>
+                    <th>Symbol</th>
+                    <th>Entity Name</th>
+                    <th>Entity Number</th>
+                </tr>
+                <tr>
+                    <td>©</td>
+                    <td>&amp;copy;</td>
+                    <td>&amp;#169;</td>
+                </tr>
+                <tr>
+                    <td>®</td>
+                    <td>&amp;reg;</td>
+                    <td>&amp;#174;</td>
+                </tr>
+                <tr>
+                    <td>™</td>
+                    <td>&amp;trade;</td>
+                    <td>&amp;#8482;</td>
+                </tr>
+                <tr>
+                    <td>&lt;</td>
+                    <td>&amp;lt;</td>
+                    <td>&amp;#60;</td>
+                </tr>
+                <tr>
+                    <td>&gt;</td>
+                    <td>&amp;gt;</td>
+                    <td>&amp;#62;</td>
+                </tr>
+                <tr>
+                    <td>&amp;</td>
+                    <td>&amp;amp;</td>
+                    <td>&amp;#38;</td>
+                </tr>
+                <tr>
+                    <td>€</td>
+                    <td>&amp;euro;</td>
+                    <td>&amp;#8364;</td>
+                </tr>
+            </table>
+            <p>
+                <strong>Why?</strong> If you write <code>&lt;p&gt;</code> in HTML, the browser thinks it’s a tag! Use <code>&amp;lt;p&amp;gt;</code> to show it as text.
+            </p>
+        </section>
+        <section>
+            <h2>🚀 Quick Revision Points</h2>
+            <ul>
+                <li><strong>&lt;video&gt;</strong> and <strong>&lt;audio&gt;</strong> embed media natively</li>
+                <li>Use <strong>controls</strong> for playback features</li>
+                <li>Use <strong>&lt;source&gt;</strong> for multiple formats</li>
+                <li>Add <strong>&lt;track&gt;</strong> for captions/subtitles</li>
+                <li>Use <strong>entities</strong> for special symbols</li>
+                <li>Always provide fallback text for unsupported browsers</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>Made with ❤️&copy; and pure HTML. Happy learning!. Happy learning and revising!</p>
+        <p> ❤️ 2025 &copy; Ritesh Ranjan</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.container{
+    background-color: #ff00ff;
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 10px 15px 20px cyan;
+}
+.ulta{
+    background-color: #ff00ff;
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: -10px -15px 20px cyan;
+}
+.orange{
+    background-color: orange;
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 10px 15px  cyan; /* no blur*/
+}
+.yellow{
+    background-color: #ff00ff;
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow:  inset 10px 15px 10px cyan;
+}
+.pink{
+    background-color: #ff00ff;
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow:   10px 15px 20px 20px cyan;
+}

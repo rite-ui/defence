@@ -1,0 +1,23 @@
+#container{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(150, 9, 9);
+    position: relative;
+}
+#recta{
+    height: 100px;
+    width: 300px;
+    background-color:rgb(20, 20, 129);
+    position: absolute;
+    top: 50px;
+}
+#circle{
+    height: 85px;
+    width: 85px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 100px;
+    top:5px;
+    
+}
